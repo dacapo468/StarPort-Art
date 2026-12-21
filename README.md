@@ -1,12 +1,18 @@
 # 星港立绘 · StarPort Art
 
-[星港 StarPort](https://github.com/dacapo468/StarPort) 的 35 张透明立绘，含 0.4.0 的 10 张默认立绘。点击名称可查看原图。
+[星港 StarPort](https://github.com/dacapo468/StarPort) 的 35 张透明立绘，含 0.5.0 的 10 张默认立绘。点击名称可查看原图。
 
 请保留[作者署名和许可说明](public/world/CHARACTER-ART-LICENSE.md)及[原作链接](public/world/companion-portraits/gallery.json)，遵守各作品的非商业使用等限制。星港代码的 MIT 许可不适用于全部立绘。
 
+## 署名更正 · Credits
+
+[ApprenTice](https://github.com/ApprenTice-Von/AI-Fanworks/tree/937dedd1298eb99042a35f056fb65884e36b47cb/ApprenTice/AI-Girls-and-Chibis) 创作了二维改编图。sdn1111 制作了另一个三维模型参考包，模型目录编号仅用于该参考包。[完整署名](public/world/CHARACTER-ART-LICENSE.md)记录了原设、二维改编和三维参考的来源。
+
+ApprenTice created the 2D adaptations. The model revision numbers belong to sdn1111’s separate 3D reference collection. See the [artwork credits](public/world/CHARACTER-ART-LICENSE.md) for the original designs and the adaptation history.
+
 ## 立绘目录
 
-| 立绘 | 0.4.0 默认 |
+| 立绘 | 0.5.0 默认 |
 | --- | --- |
 | [ChatGPT · 白龙托云](public/world/companion-portraits/gallery/chatgpt-winter.png) | ✓ |
 | [ChatGPT · 经典立绘](public/world/companion-portraits/chatgpt.png) |  |
@@ -44,4 +50,4 @@
 | [MiniMax · 海螺映像 Q版](public/world/companion-portraits/gallery/minimax-apprentice-chibi.png) |  |
 | [Hunyuan · 经典立绘](public/world/companion-portraits/hunyuan.png) | ✓ |
 
-[文件校验值](portraits.json) · [工坊资源包](https://github.com/dacapo468/StarPort-Art/releases/tag/v0.4.0)
+[文件校验值](portraits.json) · [工坊资源包](https://github.com/dacapo468/StarPort-Art/releases/tag/v0.5.0)
